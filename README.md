@@ -26,4 +26,4 @@ Hoặc dùng MCP CLI.
 
 ## Version
 
-5.1.0 (fixed)
+5.1.0 (fixed from sieu-tri-tue-mcp-v5-fixed.zip)
